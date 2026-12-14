@@ -1,6 +1,6 @@
 {
   "name": "y",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "standard utility functions for canvas",
   "scripts": {
     "test": "test"
